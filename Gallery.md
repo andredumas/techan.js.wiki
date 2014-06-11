@@ -1,0 +1,7 @@
+<table>
+<tr height="120" valign="top">
+    <td>Candlesticks<br><a href="http://bl.ocks.org/andredumas/27c4a333b0e0813e093d"><img src="http://bl.ocks.org/andredumas/raw/27c4a333b0e0813e093d/thumbnail.png" width="202"></a></td>
+    <td>Volume<br><a href="http://bl.ocks.org/andredumas/f9cb47fa9e32ce34011a"><img src="http://bl.ocks.org/andredumas/raw/f9cb47fa9e32ce34011a/thumbnail.png" width="202"></a></td>
+    <td>All Plots<br><a href="http://bl.ocks.org/andredumas/edf630690c10b89be390"><img src="http://bl.ocks.org/andredumas/raw/edf630690c10b89be390/thumbnail.png" width="202"></a></td>
+</tr>
+</table>

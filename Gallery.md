@@ -2,7 +2,13 @@
 <tr height="120" valign="top">
     <td>Candlesticks<br><a href="http://bl.ocks.org/andredumas/27c4a333b0e0813e093d"><img src="http://bl.ocks.org/andredumas/raw/27c4a333b0e0813e093d/thumbnail.png" width="202"></a></td>
     <td>Close<br><a href="http://bl.ocks.org/andredumas/af8674d57980790137a0"><img src="http://bl.ocks.org/andredumas/raw/af8674d57980790137a0/thumbnail.png" width="202"></a></td>
-    <td>Volume<br><a href="http://bl.ocks.org/andredumas/f9cb47fa9e32ce34011a"><img src="http://bl.ocks.org/andredumas/raw/f9cb47fa9e32ce34011a/thumbnail.png" width="202"></a></td>
     <td>All Plots<br><a href="http://bl.ocks.org/andredumas/edf630690c10b89be390"><img src="http://bl.ocks.org/andredumas/raw/edf630690c10b89be390/thumbnail.png" width="202"></a></td>
+    <td>OHLC<br><a href="http://bl.ocks.org/andredumas/06ad3573c0053d0e1fc7"><img src="http://bl.ocks.org/andredumas/raw/06ad3573c0053d0e1fc7/thumbnail.png" width="202"></a></td>
+</tr>
+<tr height="120" valign="top">
+    <td>Volume<br><a href="http://bl.ocks.org/andredumas/f9cb47fa9e32ce34011a"><img src="http://bl.ocks.org/andredumas/raw/f9cb47fa9e32ce34011a/thumbnail.png" width="202"></a></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 </table>

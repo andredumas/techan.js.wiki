@@ -7,7 +7,7 @@
 </tr>
 <tr height="120" valign="top">
     <td>Volume<br><a href="http://bl.ocks.org/andredumas/f9cb47fa9e32ce34011a"><img src="http://bl.ocks.org/andredumas/raw/f9cb47fa9e32ce34011a/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>Plot Zooming<br><a href="http://bl.ocks.org/andredumas/a48008ea8e2c832144db"><img src="http://bl.ocks.org/andredumas/raw/a48008ea8e2c832144db/thumbnail.png" width="202"></a></td>
     <td></td>
     <td></td>
 </tr>

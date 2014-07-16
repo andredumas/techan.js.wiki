@@ -13,7 +13,7 @@
 </tr>
 <tr height="120" valign="top">
     <td>Multiple Small Plots<br><a href="http://bl.ocks.org/andredumas/274b54b4d2c2ffa19fca"><img src="http://bl.ocks.org/andredumas/raw/274b54b4d2c2ffa19fca/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>Trendlines<br><a href="http://bl.ocks.org/andredumas/69f49097e9bb5c0c6e4d"><img src="http://bl.ocks.org/andredumas/raw/69f49097e9bb5c0c6e4d/thumbnail.png" width="202"></a></td>
     <td></td>
     <td></td>
 </tr>

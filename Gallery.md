@@ -11,4 +11,10 @@
     <td>MACD<br><a href="http://bl.ocks.org/andredumas/10d701ccb3b8b1e99878"><img src="http://bl.ocks.org/andredumas/raw/10d701ccb3b8b1e99878/thumbnail.png" width="202"></a></td>
     <td>RSI<br><a href="http://bl.ocks.org/andredumas/6da267f1c51a13dea35b"><img src="http://bl.ocks.org/andredumas/raw/6da267f1c51a13dea35b/thumbnail.png" width="202"></a></td>
 </tr>
+<tr height="120" valign="top">
+    <td>Multiple Small Plots<br><a href="http://bl.ocks.org/andredumas/274b54b4d2c2ffa19fca"><img src="http://bl.ocks.org/andredumas/raw/274b54b4d2c2ffa19fca/thumbnail.png" width="202"></a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 </table>

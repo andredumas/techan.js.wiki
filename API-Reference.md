@@ -1,3 +1,3 @@
 > Hmmmm nothing here...
 
-Comment and vote for this on issue [#1](../../issues/1), otherwise I'll be focusing on new features and enhancements.
+Comment and vote for this on issue [#1](../issues/1), otherwise I'll be focusing on new features and enhancements.

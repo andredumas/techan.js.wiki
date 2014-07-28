@@ -17,4 +17,10 @@
     <td>Supstance<br><a href="http://bl.ocks.org/andredumas/10194a84a3e46fe127d4"><img src="http://bl.ocks.org/andredumas/raw/10194a84a3e46fe127d4/thumbnail.png" width="202"></a></td>
     <td>Axis Annotation<br><a href="http://bl.ocks.org/andredumas/06d462978e089323a116"><img src="http://bl.ocks.org/andredumas/raw/06d462978e089323a116/thumbnail.png" width="202"></a></td>
 </tr>
+<tr height="120" valign="top">
+    <td>Crosshair<br><a href="http://bl.ocks.org/andredumas/045f550b72ad46301130"><img src="http://bl.ocks.org/andredumas/raw/045f550b72ad46301130/thumbnail.png" width="202"></a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 </table>

@@ -14,14 +14,23 @@ See one of:
 
 ## [Data Structures](Data-Structures)
 
+* [[OHLC & Volume|Data-Structures#ohlc--volume]]
 
-## [Plots]]
+## [techan.plot (Plots)](Plots)
 
-* [[techan.plot.axisannotation|Plots#axisannotation]] - construct a axisannotation.
-* [[techan.plot.candlestick|Plots#candlestick]] - construct a candlestick.
-* [[techan.plot.crosshair|Plots#crosshair]] - construct a crosshair.
-* [[techan.plot.ema|Plots#exponential-moving-average]] - construct a Exponential Moving Average.
-* [[techan.plot.sma|Plots#simple-moving-average]] - construct a Simple Moving Average.
+### [[Data Plots]]
+
+* [[techan.plot.candlestick|Data-Plots#candlestick]] - construct a candlestick.
+* [[techan.plot.ema|Data-Plots#exponential-moving-average]] - construct a Exponential Moving Average.
+* [[techan.plot.sma|Data-Plots#simple-moving-average]] - construct a Simple Moving Average.
+
+### [[Annotations]]
+
+* [[techan.plot.axisannotation|Annotation-Plots#axisannotation]] - construct a axisannotation.
+
+### [[Interactive]]
+
+* [[techan.plot.crosshair|Interactive-Plots#crosshair]] - construct a crosshair.
 
 ## [techan.scale (Scales)](Scales)
 

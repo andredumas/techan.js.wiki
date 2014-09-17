@@ -1,15 +1,8 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Plots**
 
-## Candlestick
 
-## OHLC
+See one of:
 
-## Volume
-
-## Simple Moving Average
-
-## Exponential Moving Average
-
-## MACD
-
-## RSI
+* [[Data Plots]] - Plot a data series.
+* [[Annotation Plots]] - Annotate charts.
+* [[Interactive Plots]] - Interact with charts

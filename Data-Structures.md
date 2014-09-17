@@ -35,9 +35,9 @@ var data = data.sort(function(a, b) {
 
 Applicable to:
 
-* [[techan.plot.candlestick|Plots#candlestick]]
-* [[techan.plot.ohlc|Plots#ohlc]]
-* [[techan.plot.volume|Plots#volume]]
+* [[techan.plot.candlestick|Data-Plots#candlestick]]
+* [[techan.plot.ohlc|Data-Plots#ohlc]]
+* [[techan.plot.volume|Data-Plots#volume]]
 
 ### Moving Averages
 
@@ -56,8 +56,8 @@ Applicable to:
 
 Applicable to:
  
-* [[techan.plot.sma|Plots#Simple-Moving-Average]]
-* [[techan.plot.ema|Plots#Exponential-Moving-Average]].
+* [[techan.plot.sma|Data-Plots#Simple-Moving-Average]]
+* [[techan.plot.ema|Data-Plots#Exponential-Moving-Average]].
 
 ### MACD
 
@@ -82,7 +82,7 @@ Applicable to:
 
 Applicable to:
 
-* [[techan.plot.macd|Plots#macd]]
+* [[techan.plot.macd|Data-Plots#macd]]
 
 ### RSI
 
@@ -107,7 +107,7 @@ Applicable to:
 
 Applicable to:
  
-* [[techan.plot.rsi|Plots#rsi]]
+* [[techan.plot.rsi|Data-Plots#rsi]]
 
 ## Annotations
 
@@ -123,7 +123,7 @@ Applicable to:
 
 Applicable to:
  
-* [[techan.plot.axisannotation|Plots#axisannotation]].
+* [[techan.plot.axisannotation|Annotation-Plots#axisannotation]].
 
 ## Interactive
 
@@ -148,7 +148,7 @@ Applicable to:
 
 Applicable to:
 
-* [[techan.plot.supstance|Plots#supstance]]
+* [[techan.plot.supstance|Interactive-Plots#supstance]]
 
 ### Trendline
 
@@ -179,4 +179,4 @@ Applicable to:
 
 Applicable to:
 
-* [[techan.plot.trendline|Plots#trendline]]
+* [[techan.plot.trendline|Interactive-Plots#trendline]]

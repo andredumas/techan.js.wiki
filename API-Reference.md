@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
-> WIP: Comment and vote for this on issue [#1](../issues/1), otherwise I'll be focusing on new features and enhancements.
+_This is WIP: Comment and vote for this on issue [#1](../issues/1), otherwise I'll be focusing on new features and enhancements._
 
 Everything in TechanJS is scoped under the `techan` namespace.
 

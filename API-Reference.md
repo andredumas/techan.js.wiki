@@ -27,8 +27,12 @@ See one of:
 ### [[Data Plots]]
 
 * [[techan.plot.candlestick|Data-Plots#candlestick]] - construct a candlestick.
+* [[techan.plot.ohlc|Data-Plots#ohlc]] - construct a ohlc.
+* [[techan.plot.volume|Data-Plots#volume]] - construct a volume.
 * [[techan.plot.ema|Data-Plots#exponential-moving-average]] - construct a Exponential Moving Average.
 * [[techan.plot.sma|Data-Plots#simple-moving-average]] - construct a Simple Moving Average.
+* [[techan.plot.macd|Data-Plots#macd]] - construct a MACD.
+* [[techan.plot.rsi|Data-Plots#rsi]] - construct a RSI.
 
 ### [[Annotations|Annotation-Plots]]
 
@@ -36,7 +40,9 @@ See one of:
 
 ### [[Interactive|Interactive-Plots]]
 
-* [[techan.plot.crosshair|Interactive-Plots#crosshair]] - construct a crosshair.
+* [[techan.plot.crosshair|Interactive-Plots#crosshair]] - construct a crosshair plot.
+* [[techan.plot.supstance|Interactive-Plots#supstance]] - construct a support/resistance line plot.
+* [[techan.plot.trendline|Interactive-Plots#trendline]] - construct a trendline plot.
 
 ## [techan.scale (Scales)](Scales)
 
@@ -47,3 +53,12 @@ See one of:
 ## [[Plot Scale Factories]]
 
 * [[techan.scale.plot.time|Plot-Scale-Factories#time]] - construct and initialise a [[techan.scale.financetime|Finance-Time-Scales]] scale.
+
+## [[Algorithms]]
+
+### [[Indicators|Indicator-Algorithms]]
+
+* [[techan.indicator.ema|Indicator-Algorithms#exponential-moving-average]] - construct a exponential moving average algorithm.
+* [[techan.indicator.macd|Indicator-Algorithms#macd]] - construct a MACD algorithm.
+* [[techan.indicator.rsi|Indicator-Algorithms#rsi]] - construct a RSI algorithm.
+* [[techan.indicator.sma|Indicator-Algorithms#simple-moving-average]] - construct a simple moving average algorithm.

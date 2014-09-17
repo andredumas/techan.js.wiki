@@ -13,3 +13,20 @@ See one of:
 * [Scales](#scales) - convert between data and visual encodings
 
 ## [Data Structures](Data-Structures)
+
+
+## [techan.plot (Plots)](Plots)
+
+* [[techan.plot.axisannotation|Plots#axisannotation]] - construct a axisannotation.
+* [[techan.plot.candlestick|Plots#candlestick]] - construct a candlestick.
+* [[techan.plot.crosshair|Plots#crosshair]] - construct a crosshair.
+* [[techan.plot.ema|Plots#exponential-moving-average]] - construct a Exponential Moving Average.
+* [[techan.plot.sma|Plots#simple-moving-average]] - construct a Simple Moving Average.
+
+## [techan.scale (Scales)](Scales)
+
+* [[techan.scale.financetime|Scales#financetime]] - construct a finance time scale.
+
+### [techan.scale.plot (Scale Factories)](Factories)
+
+* [[techan.scale.plot.time|Scale-Factories#time]] - construct and initialise a [[techan.scale.financetime|Scales#financetime]] scale and initialise with the data passed.

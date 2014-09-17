@@ -15,7 +15,7 @@ See one of:
 ## [Data Structures](Data-Structures)
 
 
-## [techan.plot (Plots)](Plots)
+## [Plots]]
 
 * [[techan.plot.axisannotation|Plots#axisannotation]] - construct a axisannotation.
 * [[techan.plot.candlestick|Plots#candlestick]] - construct a candlestick.
@@ -25,8 +25,10 @@ See one of:
 
 ## [techan.scale (Scales)](Scales)
 
-* [[techan.scale.financetime|Scales#financetime]] - construct a finance time scale.
+### [[Finance Time Scales]]
 
-### [techan.scale.plot (Scale Factories)](Factories)
+* [[techan.scale.financetime|Finance Time Scales]] - construct a finance time scale.
 
-* [[techan.scale.plot.time|Scale-Factories#time]] - construct and initialise a [[techan.scale.financetime|Scales#financetime]] scale and initialise with the data passed.
+## [[Plot Scale Factories]]
+
+* [[techan.scale.plot.time|Plot-Scale-Factories#time]] - construct and initialise a [[techan.scale.financetime|Finance-Time-Scales]] scale.

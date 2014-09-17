@@ -12,9 +12,6 @@ var data = data.sort(function(a, b) {
 
 ### OHLC & Volume
 
-For `[[techan.plot.candlestick|Plots#candlestick]]`, `[[techan.plot.candlestick|Plots#ohlc]]`,
-`[[techan.plot.candlestick|Plots#volume]]`.
-
 ```javascript
 [
     {
@@ -36,10 +33,13 @@ For `[[techan.plot.candlestick|Plots#candlestick]]`, `[[techan.plot.candlestick|
 ]
 ```
 
+Applicable to:
+
+* [[techan.plot.candlestick|Plots#candlestick]]
+* [[techan.plot.candlestick|Plots#ohlc]]
+* [[techan.plot.candlestick|Plots#volume]]
+
 ### Moving Averages
-
-For [[techan.plot.sma|Plots#Simple-Moving-Average]], [[techan.plot.ema|Plots#Exponential-Moving-Average]].
-
 
 ```javascript
 [
@@ -54,9 +54,12 @@ For [[techan.plot.sma|Plots#Simple-Moving-Average]], [[techan.plot.ema|Plots#Exp
 ]
 ```
 
-### MACD
+Applicable to:
+ 
+* [[techan.plot.sma|Plots#Simple-Moving-Average]]
+* [[techan.plot.ema|Plots#Exponential-Moving-Average]].
 
-For [[techan.plot.macd|Plots#macd]].
+### MACD
 
 ```javascript
 [
@@ -77,9 +80,11 @@ For [[techan.plot.macd|Plots#macd]].
 ]
 ```
 
-### RSI
+Applicable to:
 
-For [[techan.plot.rsi|Plots#rsi]].
+* [[techan.plot.macd|Plots#macd]]
+
+### RSI
 
 ```javascript
 [
@@ -100,11 +105,13 @@ For [[techan.plot.rsi|Plots#rsi]].
 ]
 ```
 
+Applicable to:
+ 
+* [[techan.plot.rsi|Plots#rsi]]
+
 ## Annotations
 
 ### Axis
-
-For [[techan.plot.axisannotation|Plots#axisannotation]].
 
 ```javascript
 [
@@ -114,11 +121,13 @@ For [[techan.plot.axisannotation|Plots#axisannotation]].
 ]
 ```
 
+Applicable to:
+ 
+* [[techan.plot.axisannotation|Plots#axisannotation]].
+
 ## Interactive
 
 ### Supstance
-
-For [[techan.plot.supstance|Plots#supstance]].
 
 *Note:* Start and end dates are currently not used, but probably will be in future
 
@@ -137,9 +146,11 @@ For [[techan.plot.supstance|Plots#supstance]].
 ]
 ```
 
-### Trendline
+Applicable to:
 
-For [[techan.plot.trendline|Plots#trendline]].
+* [[techan.plot.supstance|Plots#supstance]]
+
+### Trendline
 
 ```javascript
 [
@@ -165,3 +176,7 @@ For [[techan.plot.trendline|Plots#trendline]].
     }
 ]
 ```
+
+Applicable to:
+
+* [[techan.plot.trendline|Plots#trendline]]

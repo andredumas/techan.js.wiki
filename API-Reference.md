@@ -8,9 +8,10 @@ TechanJS uses [[semantic versioning|http://semver.org]]. You can find the curren
 
 See one of:
 
-* [Data Structures](#data-structures) - required data structures for [plots](#plots).
+* [Data Structures](#data-structures) - required data structures for [plots](#plots)
 * [Plots](#techanplot-plots) - plots render and visualise the supplied data
 * [Scales](#techanscale-scales) - convert between data and visual encodings
+* [Algorithms](#algorithms) - calculate indicators and other technical analysis algorithms
 
 ## [Data Structures](Data-Structures)
 

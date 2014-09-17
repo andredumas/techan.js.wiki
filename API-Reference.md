@@ -15,6 +15,12 @@ See one of:
 ## [Data Structures](Data-Structures)
 
 * [[OHLC & Volume|Data-Structures#ohlc--volume]]
+* [[Moving Averages|Data-Structures#moving-averages]]
+* [[MACD|Data-Structures#macd]]
+* [[RSI|Data-Structures#rsi]]
+* [[Axis Annotations|Data-Structures#axis]]
+* [[Support & Resistance|Data-Structures#supstance]]
+* [[Trendline|Data-Structures#trendline]]
 
 ## [techan.plot (Plots)](Plots)
 

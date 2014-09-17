@@ -53,7 +53,7 @@ See one of:
 
 ## [[Plot Scale Factories]]
 
-* [[techan.scale.plot.time|Plot-Scale-Factories#time]] - construct and initialise a [[techan.scale.financetime|Finance-Time-Scales]] scale.
+* [[techan.scale.plot.time|Plot-Scale-Factories#time]] - construct and initialise a [[financetime|Finance-Time-Scales]] scale.
 
 ## [[Algorithms]]
 

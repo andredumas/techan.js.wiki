@@ -3,15 +3,17 @@
 TechanJS expects data to be of a specific structure. All data arrays are assumed to be sorted in ascending date order:
 
 ```javascript
-var data = data.sort(function(a, b) { return d3.ascending(a.date, b.date); });
+var data = data.sort(function(a, b) { 
+  return d3.ascending(a.date, b.date); 
+});
 ```
 
 ## Data Plots
 
 ### OHLC & Volume
 
-For [[techan.plot.candlestick|Plots#candlestick]], [[techan.plot.candlestick|Plots#ohlc]],
-[[techan.plot.candlestick|Plots#volume]].
+For `[[techan.plot.candlestick|Plots#candlestick]]`, `[[techan.plot.candlestick|Plots#ohlc]]`,
+`[[techan.plot.candlestick|Plots#volume]]`.
 
 ```javascript
 [

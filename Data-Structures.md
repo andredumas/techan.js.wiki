@@ -36,8 +36,8 @@ var data = data.sort(function(a, b) {
 Applicable to:
 
 * [[techan.plot.candlestick|Plots#candlestick]]
-* [[techan.plot.candlestick|Plots#ohlc]]
-* [[techan.plot.candlestick|Plots#volume]]
+* [[techan.plot.ohlc|Plots#ohlc]]
+* [[techan.plot.volume|Plots#volume]]
 
 ### Moving Averages
 

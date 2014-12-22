@@ -21,6 +21,6 @@
     <td>Crosshair<br><a href="http://bl.ocks.org/andredumas/045f550b72ad46301130"><img src="http://bl.ocks.org/andredumas/raw/045f550b72ad46301130/thumbnail.png" width="202"></a></td>
     <td>Feed<br><a href="http://bl.ocks.org/andredumas/95f1f22130fb1a3a8181"><img src="http://bl.ocks.org/andredumas/raw/95f1f22130fb1a3a8181/thumbnail.png" width="202"></a></td>
     <td>Time Scale<br><a href="http://bl.ocks.org/andredumas/17be8c0973ac92acd6e5"><img src="http://bl.ocks.org/andredumas/raw/17be8c0973ac92acd6e5/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>Ichimoku Cloud<br><a href="http://bl.ocks.org/andredumas/ef212e7c26d2b7ba5403"><img src="http://bl.ocks.org/andredumas/raw/ef212e7c26d2b7ba5403/thumbnail.png" width="202"></a></td>
 </tr>
 </table>

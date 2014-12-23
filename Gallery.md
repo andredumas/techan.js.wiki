@@ -23,4 +23,10 @@
     <td>Time Scale<br><a href="http://bl.ocks.org/andredumas/17be8c0973ac92acd6e5"><img src="http://bl.ocks.org/andredumas/raw/17be8c0973ac92acd6e5/thumbnail.png" width="202"></a></td>
     <td>Ichimoku Cloud<br><a href="http://bl.ocks.org/andredumas/ef212e7c26d2b7ba5403"><img src="http://bl.ocks.org/andredumas/raw/ef212e7c26d2b7ba5403/thumbnail.png" width="202"></a></td>
 </tr>
+<tr height="120" valign="top">
+    <td>Average True Range (ATR)<br><a href="http://bl.ocks.org/andredumas/5cb069d5cc38397d6fc1"><img src="http://bl.ocks.org/andredumas/raw/5cb069d5cc38397d6fc1/thumbnail.png" width="202"></a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 </table>

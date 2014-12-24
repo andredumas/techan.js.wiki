@@ -25,7 +25,7 @@
 </tr>
 <tr height="120" valign="top">
     <td>Average True Range (ATR)<br><a href="http://bl.ocks.org/andredumas/5cb069d5cc38397d6fc1"><img src="http://bl.ocks.org/andredumas/raw/5cb069d5cc38397d6fc1/thumbnail.png" width="202"></a></td>
-    <td></td>
+    <td>ATR Trailing Stop<br><a href="http://bl.ocks.org/andredumas/55cacf3a2a4881f0be66"><img src="http://bl.ocks.org/andredumas/raw/55cacf3a2a4881f0be66/thumbnail.png" width="202"></a></td>
     <td></td>
     <td></td>
 </tr>

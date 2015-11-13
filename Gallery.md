@@ -29,4 +29,10 @@
     <td>Brushing With Large Data<br><a href="http://bl.ocks.org/andredumas/a5acb93bae58f0805b53"><img src="http://bl.ocks.org/andredumas/raw/a5acb93bae58f0805b53/thumbnail.png" width="202"></a></td>
     <td>SVG Arrow Primitive<br><a href="http://bl.ocks.org/andredumas/26f67acd490c4e48fe0e"><img src="http://bl.ocks.org/andredumas/raw/26f67acd490c4e48fe0e/thumbnail.png" width="202"></a></td>
 </tr>
+<tr height="120" valign="top">
+    <td>Tick Spread Plot<br><a href="http://bl.ocks.org/andredumas/f6b6f776becc34b9c71a"><img src="http://bl.ocks.org/andredumas/raw/f6b6f776becc34b9c71a/thumbnail.png" width="202"></a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
 </table>

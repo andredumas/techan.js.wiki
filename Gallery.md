@@ -26,14 +26,14 @@
     <td>Average True Range (ATR)<br><a href="http://bl.ocks.org/andredumas/5cb069d5cc38397d6fc1"><img src="http://bl.ocks.org/andredumas/raw/5cb069d5cc38397d6fc1/thumbnail.png" width="202"></a></td>
 </tr>
 <tr height="120" valign="top">
+    <td>Heikin-Ashi<br><a href="http://bl.ocks.org/andredumas/b0162d7d7a37dac058a78ee96d186a85"><img src="http://bl.ocks.org/andredumas/raw/b0162d7d7a37dac058a78ee96d186a85/thumbnail.png" width="202"></a></td>
     <td>Ichimoku Cloud<br><a href="http://bl.ocks.org/andredumas/ef212e7c26d2b7ba5403"><img src="http://bl.ocks.org/andredumas/raw/ef212e7c26d2b7ba5403/thumbnail.png" width="202"></a></td>
     <td>MACD<br><a href="http://bl.ocks.org/andredumas/10d701ccb3b8b1e99878"><img src="http://bl.ocks.org/andredumas/raw/10d701ccb3b8b1e99878/thumbnail.png" width="202"></a></td>
     <td>RSI<br><a href="http://bl.ocks.org/andredumas/6da267f1c51a13dea35b"><img src="http://bl.ocks.org/andredumas/raw/6da267f1c51a13dea35b/thumbnail.png" width="202"></a></td>
-    <td>Stochastic Oscillator<br><a href="http://bl.ocks.org/andredumas/ca282714b8a0580e56623053b18ce8f9"><img src="http://bl.ocks.org/andredumas/raw/ca282714b8a0580e56623053b18ce8f9/thumbnail.png" width="202"></a></td>
 </tr>
 <tr height="120" valign="top">
+    <td>Stochastic Oscillator<br><a href="http://bl.ocks.org/andredumas/ca282714b8a0580e56623053b18ce8f9"><img src="http://bl.ocks.org/andredumas/raw/ca282714b8a0580e56623053b18ce8f9/thumbnail.png" width="202"></a></td>
     <td>Williams %R<br><a href="http://bl.ocks.org/andredumas/c12073b8800f50dd9de03ce590073ab6"><img src="http://bl.ocks.org/andredumas/raw/c12073b8800f50dd9de03ce590073ab6/thumbnail.png" width="202"></a></td>
-    <td></td>
     <td></td>
     <td></td>
 </tr>

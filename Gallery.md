@@ -50,13 +50,13 @@
 </tr>
 <tr height="120" valign="top">
     <td>Supstance<br><a href="http://bl.ocks.org/andredumas/10194a84a3e46fe127d4"><img src="http://bl.ocks.org/andredumas/raw/10194a84a3e46fe127d4/thumbnail.png" width="202"></a></td>
+    <td>Axis Annotations<br><a href="http://bl.ocks.org/andredumas/06d462978e089323a116"><img src="http://bl.ocks.org/andredumas/raw/06d462978e089323a116/thumbnail.png" width="202"></a></td>
     <td>Crosshair<br><a href="http://bl.ocks.org/andredumas/045f550b72ad46301130"><img src="http://bl.ocks.org/andredumas/raw/045f550b72ad46301130/thumbnail.png" width="202"></a></td>
     <td>Brushing With Large Data<br><a href="http://bl.ocks.org/andredumas/a5acb93bae58f0805b53"><img src="http://bl.ocks.org/andredumas/raw/a5acb93bae58f0805b53/thumbnail.png" width="202"></a></td>
-    <td>Trade Arrows<br><a href="http://bl.ocks.org/andredumas/3c0eefdd77a6380b1a35"><img src="http://bl.ocks.org/andredumas/raw/3c0eefdd77a6380b1a35/thumbnail.png" width="202"></a></td>
 </tr>
 <tr>
+    <td>Trade Arrows<br><a href="http://bl.ocks.org/andredumas/3c0eefdd77a6380b1a35"><img src="http://bl.ocks.org/andredumas/raw/3c0eefdd77a6380b1a35/thumbnail.png" width="202"></a></td>
     <td>Feed<br><a href="http://bl.ocks.org/andredumas/95f1f22130fb1a3a8181"><img src="http://bl.ocks.org/andredumas/raw/95f1f22130fb1a3a8181/thumbnail.png" width="202"></a></td>
-    <td></td>
     <td></td>
     <td></td>
 </tr>
